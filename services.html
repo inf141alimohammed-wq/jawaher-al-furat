@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>عقاراتنا وخدماتنا | جواهر الفرات العقارية</title>
+  <meta name="description" content="جواهر الفرات العقارية: بيع وإيجار الشقق والفلل والمحلات التجارية.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="logo" src="images/logo.svg" alt="شعار شركة جواهر الفرات العقارية">
+        <span>جواهر الفرات العقارية</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">القائمة</button>
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="services.html" class="active" aria-current="page">عقاراتنا وخدماتنا</a></li>
+        <li><a href="contact.html">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>عقاراتنا وخدماتنا</h1>
+        <p>اختر نوع العقار لتصفية القائمة.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2>العقارات المعروضة</h2>
+        <div class="filters" role="group" aria-label="تصفية العقارات">
+          <button class="filter-btn active" type="button" data-filter="all">الكل</button>
+          <button class="filter-btn" type="button" data-filter="apartment">شقق</button>
+          <button class="filter-btn" type="button" data-filter="villa">فلل</button>
+          <button class="filter-btn" type="button" data-filter="commercial">تجاري</button>
+        </div>
+
+        <div class="cards" id="propertyList">
+          <article class="card" data-type="apartment">
+            <img src="images/apartment.svg" alt="شقة سكنية في عمارة حديثة" width="600" height="400">
+            <div class="card-body">
+              <h3>شقة 120 متراً</h3>
+              <p>ثلاث غرف وصالة ومطبخ، في حي هادئ.</p>
+              <p class="price">السعر: [ضع السعر]</p>
+            </div>
+          </article>
+          <article class="card" data-type="villa">
+            <img src="images/villa.svg" alt="فيلا سكنية مع حديقة" width="600" height="400">
+            <div class="card-body">
+              <h3>فيلا مع حديقة</h3>
+              <p>أربع غرف نوم ومرآب وحديقة أمامية.</p>
+              <p class="price">السعر: [ضع السعر]</p>
+            </div>
+          </article>
+          <article class="card" data-type="commercial">
+            <img src="images/commercial.svg" alt="محل تجاري في مبنى متعدد الطوابق" width="600" height="400">
+            <div class="card-body">
+              <h3>محل تجاري</h3>
+              <p>واجهة على شارع رئيسي ومناسب لجميع الأنشطة.</p>
+              <p class="price">السعر: [ضع السعر]</p>
+            </div>
+          </article>
+          <article class="card" data-type="apartment">
+            <img src="images/apartment.svg" alt="شقة للإيجار قرب الخدمات" width="600" height="400">
+            <div class="card-body">
+              <h3>شقة للإيجار</h3>
+              <p>قريبة من المدارس والأسواق.</p>
+              <p class="price">الإيجار: [ضع المبلغ]</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-alt">
+      <div class="container">
+        <h2>خدمات الشركة</h2>
+        <ul class="values-list">
+          <li>بيع وشراء العقارات.</li>
+          <li>تأجير الشقق والمحلات.</li>
+          <li>تقييم العقارات وتسعيرها.</li>
+          <li>إدارة العقارات للمالكين.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section>
+          <h2>جواهر الفرات العقارية</h2>
+          <p>شركة عقارية متخصصة في البيع والإيجار وإدارة العقارات.</p>
+        </section>
+        <section>
+          <h2>روابط سريعة</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="services.html">عقاراتنا وخدماتنا</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>تواصل معنا</h2>
+          <address>
+            العنوان: [ضع العنوان الحقيقي للشركة]<br>
+            الهاتف: <a href="tel:+9647000000000">[ضع رقم الهاتف الحقيقي]</a>
+          </address>
+        </section>
+      </div>
+      <p class="copyright">© 2026 جواهر الفرات العقارية. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

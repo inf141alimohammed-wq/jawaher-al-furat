@@ -1,0 +1,403 @@
+/* ===== Variables ===== */
+:root {
+  --river: #0e3b43;
+  --river-light: #1d6a73;
+  --sand: #f4eee1;
+  --brass: #8a5d12;
+  --brass-bg: #e8c36a;
+  --ink: #14201f;
+  --white: #ffffff;
+  --radius: 0.75rem;
+}
+
+/* ===== Base ===== */
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--ink);
+  background-color: var(--sand);
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+a {
+  color: var(--river-light);
+}
+
+h1, h2, h3 {
+  color: var(--river);
+  line-height: 1.4;
+}
+
+h1 { font-size: 2rem; margin: 0 0 1rem; }
+h2 { font-size: 1.5rem; margin: 0 0 1rem; }
+h3 { font-size: 1.15rem; margin: 0 0 0.5rem; }
+
+:focus-visible {
+  outline: 0.19rem solid var(--brass);
+  outline-offset: 0.2rem;
+}
+
+.container {
+  width: 92%;
+  max-width: 75rem;
+  margin: 0 auto;
+}
+
+/* ===== Header and navigation (flexbox) ===== */
+.site-header {
+  background-color: var(--river);
+  position: relative;
+}
+
+.header-inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 0.8rem 0;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: var(--white);
+  text-decoration: none;
+  font-size: 1.25rem;
+  font-weight: bold;
+}
+
+.logo {
+  width: 3rem;
+  height: 3rem;
+}
+
+.main-nav ul {
+  display: flex;
+  gap: 0.5rem;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.main-nav a {
+  display: block;
+  padding: 0.5rem 1rem;
+  color: var(--white);
+  text-decoration: none;
+  border-radius: var(--radius);
+}
+
+.main-nav a:hover,
+.main-nav a.active {
+  background-color: var(--brass-bg);
+  color: var(--ink);
+}
+
+.menu-toggle {
+  display: none;
+  background-color: var(--brass-bg);
+  color: var(--ink);
+  border: none;
+  padding: 0.5rem 1rem;
+  font: inherit;
+  font-weight: bold;
+  border-radius: var(--radius);
+  cursor: pointer;
+}
+
+/* ===== Hero ===== */
+.hero {
+  background-color: var(--river);
+  color: var(--white);
+  padding: 3rem 0;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.hero h1 {
+  color: var(--white);
+  font-size: 2.4rem;
+}
+
+.hero p {
+  max-width: 32rem;
+}
+
+.hero img {
+  border-radius: var(--radius);
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--brass-bg);
+  color: var(--ink);
+  padding: 0.7rem 1.6rem;
+  border: none;
+  border-radius: var(--radius);
+  font: inherit;
+  font-weight: bold;
+  text-decoration: none;
+  cursor: pointer;
+}
+
+.btn:hover {
+  background-color: var(--white);
+}
+
+/* ===== Page title band (About, Services, Contact) ===== */
+.page-title {
+  background-color: var(--river);
+  color: var(--white);
+  padding: 2rem 0;
+}
+
+.page-title h1 {
+  color: var(--white);
+  margin: 0;
+}
+
+.page-title p {
+  margin: 0.5rem 0 0;
+}
+
+/* ===== Sections ===== */
+.section {
+  padding: 3rem 0;
+}
+
+.section-alt {
+  background-color: var(--white);
+}
+
+/* ===== Cards (grid) ===== */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
+  gap: 1.5rem;
+}
+
+.card {
+  background-color: var(--white);
+  border: 0.06rem solid #d9cfb8;
+  border-radius: var(--radius);
+  overflow: hidden;
+}
+
+.card-body {
+  padding: 1rem 1.25rem 1.25rem;
+}
+
+.price {
+  color: var(--brass);
+  font-weight: bold;
+}
+
+/* ===== Filter buttons (JavaScript) ===== */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-bottom: 1.5rem;
+}
+
+.filter-btn {
+  background-color: var(--white);
+  color: var(--river);
+  border: 0.1rem solid var(--river);
+  padding: 0.4rem 1.1rem;
+  border-radius: 62rem;
+  font: inherit;
+  cursor: pointer;
+}
+
+.filter-btn.active {
+  background-color: var(--river);
+  color: var(--white);
+}
+
+.card.hidden {
+  display: none;
+}
+
+/* ===== About page ===== */
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2rem;
+  align-items: center;
+}
+
+.about-grid img {
+  border-radius: var(--radius);
+}
+
+.values-list {
+  padding-inline-start: 1.25rem;
+}
+
+.table-wrap {
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: var(--white);
+}
+
+th, td {
+  padding: 0.75rem 1rem;
+  text-align: start;
+  border: 0.06rem solid #d9cfb8;
+}
+
+th {
+  background-color: var(--river);
+  color: var(--white);
+}
+
+/* ===== Contact page ===== */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 3fr 2fr;
+  gap: 2rem;
+}
+
+.form-box,
+.info-box {
+  background-color: var(--white);
+  border: 0.06rem solid #d9cfb8;
+  border-radius: var(--radius);
+  padding: 1.5rem;
+}
+
+.field {
+  margin-bottom: 1rem;
+}
+
+.field label {
+  display: block;
+  font-weight: bold;
+  margin-bottom: 0.3rem;
+}
+
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  font: inherit;
+  color: var(--ink);
+  border: 0.1rem solid #8a8a8a;
+  border-radius: 0.5rem;
+}
+
+.field input.invalid,
+.field textarea.invalid {
+  border-color: #b3261e;
+}
+
+.error-text {
+  display: block;
+  color: #b3261e;
+  font-size: 0.9rem;
+  min-height: 1.3rem;
+}
+
+.form-message {
+  margin-top: 1rem;
+  font-weight: bold;
+  color: #12633a;
+}
+
+/* ===== Footer ===== */
+.site-footer {
+  background-color: var(--river);
+  color: var(--white);
+  padding: 2rem 0 1rem;
+}
+
+.footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+  gap: 1.5rem;
+}
+
+.site-footer h2 {
+  color: var(--brass-bg);
+  font-size: 1.1rem;
+}
+
+.site-footer a {
+  color: var(--white);
+}
+
+.footer-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.copyright {
+  text-align: center;
+  margin: 1.5rem 0 0;
+  padding-top: 1rem;
+  border-top: 0.06rem solid var(--river-light);
+}
+
+/* ===== Responsive: tablet and phone (media queries) ===== */
+@media (max-width: 48em) {
+  h1 { font-size: 1.6rem; }
+  .hero h1 { font-size: 1.8rem; }
+
+  .menu-toggle {
+    display: block;
+  }
+
+  .main-nav {
+    display: none;
+    width: 100%;
+  }
+
+  .main-nav.open {
+    display: block;
+  }
+
+  .main-nav ul {
+    flex-direction: column;
+  }
+
+  .hero-inner,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ===== Large screens (desktop 1200px and above) ===== */
+@media (min-width: 75em) {
+  body {
+    font-size: 1.1rem;
+  }
+
+  .hero h1 {
+    font-size: 2.8rem;
+  }
+}

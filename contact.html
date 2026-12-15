@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>اتصل بنا | جواهر الفرات العقارية</title>
+  <meta name="description" content="جواهر الفرات العقارية: بيع وإيجار الشقق والفلل والمحلات التجارية.">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img class="logo" src="images/logo.svg" alt="شعار شركة جواهر الفرات العقارية">
+        <span>جواهر الفرات العقارية</span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" type="button" aria-expanded="false" aria-controls="mainNav">القائمة</button>
+      <nav class="main-nav" id="mainNav" aria-label="القائمة الرئيسية">
+        <ul>
+        <li><a href="index.html">الرئيسية</a></li>
+        <li><a href="about.html">من نحن</a></li>
+        <li><a href="services.html">عقاراتنا وخدماتنا</a></li>
+        <li><a href="contact.html" class="active" aria-current="page">اتصل بنا</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="page-title">
+      <div class="container">
+        <h1>اتصل بنا</h1>
+        <p>أرسل لنا رسالتك وسنرد عليك بأقرب وقت.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container contact-grid">
+        <section class="form-box">
+          <h2>أرسل رسالة</h2>
+          <form id="contactForm" novalidate>
+            <div class="field">
+              <label for="name">الاسم</label>
+              <input type="text" id="name" name="name" autocomplete="name">
+              <span class="error-text" id="nameError"></span>
+            </div>
+            <div class="field">
+              <label for="email">البريد الإلكتروني</label>
+              <input type="email" id="email" name="email" autocomplete="email">
+              <span class="error-text" id="emailError"></span>
+            </div>
+            <div class="field">
+              <label for="subject">الموضوع</label>
+              <input type="text" id="subject" name="subject">
+              <span class="error-text" id="subjectError"></span>
+            </div>
+            <div class="field">
+              <label for="message">الرسالة</label>
+              <textarea id="message" name="message" rows="5"></textarea>
+              <span class="error-text" id="messageError"></span>
+            </div>
+            <button class="btn" type="submit">إرسال الرسالة</button>
+            <p class="form-message" id="formMessage" role="status"></p>
+          </form>
+        </section>
+
+        <section class="info-box">
+          <h2>بيانات التواصل</h2>
+          <address>
+            <p><strong>العنوان:</strong> [ضع العنوان الحقيقي للشركة]</p>
+            <p><strong>الهاتف:</strong> <a href="tel:+9647000000000">[ضع رقم الهاتف الحقيقي]</a></p>
+            <p><strong>ساعات العمل:</strong> من السبت إلى الخميس</p>
+          </address>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <section>
+          <h2>جواهر الفرات العقارية</h2>
+          <p>شركة عقارية متخصصة في البيع والإيجار وإدارة العقارات.</p>
+        </section>
+        <section>
+          <h2>روابط سريعة</h2>
+          <ul class="footer-links">
+            <li><a href="index.html">الرئيسية</a></li>
+            <li><a href="about.html">من نحن</a></li>
+            <li><a href="services.html">عقاراتنا وخدماتنا</a></li>
+            <li><a href="contact.html">اتصل بنا</a></li>
+          </ul>
+        </section>
+        <section>
+          <h2>تواصل معنا</h2>
+          <address>
+            العنوان: [ضع العنوان الحقيقي للشركة]<br>
+            الهاتف: <a href="tel:+9647000000000">[ضع رقم الهاتف الحقيقي]</a>
+          </address>
+        </section>
+      </div>
+      <p class="copyright">© 2026 جواهر الفرات العقارية. جميع الحقوق محفوظة.</p>
+    </div>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
